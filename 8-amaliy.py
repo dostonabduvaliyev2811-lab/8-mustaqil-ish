@@ -1,5 +1,5 @@
 import os
-
+#https://github.com/dostonabduvaliyev2811-lab/8-mustaqil-ish.git
 fayl_nomi = "natijalar.txt"
 
 
